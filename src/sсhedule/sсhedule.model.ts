@@ -1,4 +1,4 @@
-export class SheduleModel {
+export class SсheduleModel {
     id: number;
     name:string;
 }
